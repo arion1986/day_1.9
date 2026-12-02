@@ -27,12 +27,13 @@
 .dv5{
     display: flex;
     align-items: center;
-    max-width: 1150px;
+    max-width: 1110px;
     margin: auto;
     background-color: #fff7f7;
     padding: 0px 0px 0px 40px;
     border-top-right-radius: 50px;
     border-top-left-radius: 50px;
+    gap: 30px;
     
 }
 .dv6{
@@ -78,4 +79,65 @@
     position: relative;
     bottom: 100px;
     background-color: white;
+}
+.dc2{
+    background-color: #24AB701A;
+    color: #24AB70;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+.dc3{
+    display: flex;
+    align-items: end;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+}
+.dc4{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.dc5{
+    width: 373px;
+    border-radius: 20px;
+   
+
+}
+.dc6{
+    width: 373px;
+}
+.dc7{
+    padding: 15px 15px 30px 15px;
+    
+}
+.dc8{
+    display: flex;
+    align-items: center;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+}
+.dc9{
+    width: 400px;
+}
+.dc10{
+    border: 1px solid rgb(211, 211, 211);
+    text-align: center;
+    width: 150px;
+    padding: 40px 5px 40px 5px;
+    border-radius: 5px;
+}
+.df1{
+    display: flex;
+    gap: 20px;
+   
+}
+.df2{
+    display: flex;
+    align-items: start;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
 }
