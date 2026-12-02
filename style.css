@@ -169,3 +169,67 @@
     gap: 5px;
    width: 650px;
 }
+.df7{
+    width: 1150px;
+    
+}
+.df8{
+    max-width: 1150px;
+    margin: auto;
+}
+.df9{
+    display: flex;
+    max-width: 1160px;
+    margin: auto;
+    justify-content: space-between;
+    position: relative;
+    bottom: 210px;
+}
+.df10{
+    width: 20px;
+    height: 20px;
+    background-color: #24AB70;
+    border-radius: 50px;
+}
+.dg1{
+    background-color: #1f5f4364;
+    width: fit-content;
+    padding: 20px;
+    border-radius: 50px;
+    border: 20px solid #1f9c668e;
+   position: relative;
+    left: 760px;
+    bottom: 425px;
+}
+.dg2{
+    max-width: 1150px;
+    margin: auto;
+   
+}
+.dg3{
+    outline: none;
+    border: none;
+    width: 250px;
+}
+.dg4{
+    border: 2px solid rgb(235, 235, 235);
+    width: fit-content;
+    border-radius: 30px;
+    padding: 0px 0px 0px 20px;
+    background-color: #F4FBf8;
+}
+.dg5{
+    width: 500px;
+}
+.dg6{
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    position: relative;
+    bottom: 400px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+}
