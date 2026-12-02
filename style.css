@@ -233,3 +233,15 @@
     padding: 40px;
     border-radius: 15px;
 }
+.dg7{
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.dg8{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
