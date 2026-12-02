@@ -29,7 +29,7 @@
     align-items: center;
     max-width: 1110px;
     margin: auto;
-    background-color: #fff7f7;
+    background-color:#24AB700A;
     padding: 0px 0px 0px 40px;
     border-top-right-radius: 50px;
     border-top-left-radius: 50px;
@@ -140,4 +140,32 @@
     max-width: 1150px;
     margin: auto;
     justify-content: space-between;
+    
+}
+.df3{
+    display: flex;
+    align-items: center;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+    background-color: #F4FBf8;
+    border-radius: 10px;
+}
+.df4{
+    width: 450px;
+}
+.df5{
+    display: flex;
+    align-items: center;
+    max-width: 1130px;
+    margin: auto;
+    justify-content: space-between;
+    padding: 0px 0px 0px 20px;
+    background-color: #FAFAfa;
+    border-radius: 15px;
+}
+.df6{
+    display: flex;
+    gap: 5px;
+   width: 650px;
 }
