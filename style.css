@@ -245,3 +245,8 @@
     align-items: center;
     gap: 20px;
 }
+.fix{
+    display: flex;
+    align-items: start;
+    gap: 200px;
+}
